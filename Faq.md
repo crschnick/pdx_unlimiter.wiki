@@ -1,4 +1,3 @@
-
 ### Why should I use this?
 
 If you are an experienced player of various Paradox games, you probably have encountered the following situations:
