@@ -93,15 +93,6 @@ They are called synthetic, because these entries do not actually exist like this
 In the case shown above, there actually exist 732 entries with the key `rebel_faction` instead.
 This merging is done for readability.
 
-## Navigation
-
-The navigation bar located at the top shows you exactly
-where you currently are in your savegame and also allows you go back up.
-It looks like this:
-
-![Nav-Bar](docs/nav-bar.png)
-
-
 ## Navigation and Filters
 
 The navigation bar located at the top shows you exactly
