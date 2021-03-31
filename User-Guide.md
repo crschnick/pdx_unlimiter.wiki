@@ -1,16 +1,3 @@
-## Table of Contents
-
-- [Game Installations](#game-installations)
-- [Importing savegames](#savegame-importing-and-storage)
-- [Managing campaigns and folders](#campaigns-and-folders)
-- [Managing savegames](#savegames)
-- [Launching savegames](#launching-savegames)
-- [Other things to do with savegames](#savegame-actions)
-- [How to savescum](#savegame-checkpoints-and-savescumming)
-- [Accessing the raw savegame files](#working-with-the-raw-savegame-files)
-- [Troubleshooting](#troubleshooting)
-
-
 ## Game Installations
 
 Upon installation of the Pdx-Unlimiter, you probably have a couple of Paradox games
