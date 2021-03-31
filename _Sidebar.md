@@ -1,6 +1,6 @@
-[User Guide](#user-guide)
-- [Game Installations](#game-installations)
-- [Importing savegames](#savegame-importing-and-storage)
+[User Guide](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide)
+- [Game Installations](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#game-installations)
+- [Importing savegames](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-importing-and-storage)
 - [Managing campaigns and folders](#campaigns-and-folders)
 - [Managing savegames](#savegames)
 - [Launching savegames](#launching-savegames)
@@ -8,3 +8,8 @@
 - [How to savescum](#savegame-checkpoints-and-savescumming)
 - [Accessing the raw savegame files](#working-with-the-raw-savegame-files)
 - [Troubleshooting](#troubleshooting)
+
+[Editor Guide](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide)
+- [File structure](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#file-structure)
+- [File contents](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#file-contents)
+- [Navigation and filters](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#navigation-and-filters)
