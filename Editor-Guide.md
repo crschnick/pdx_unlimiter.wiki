@@ -15,7 +15,7 @@ If it is uncompressed, there is only one big file displayed:
 ![Uncmpressed](docs/uncompressed.png)
 
 Note that Ironman savegames usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
-This means that you can't edit Ironman savegames directly, however you can make use of the [Ironman Converter](#a) that comes with the Pdx-Unlimiter that can turn any Ironman savegame into a normal one. (But not the other way around)
+This means that you can't edit Ironman savegames directly, however you can make use of the [Ironman Converter](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter that can turn any Ironman savegame into a normal one. (But not the other way around)
 
 ### File contents
 
