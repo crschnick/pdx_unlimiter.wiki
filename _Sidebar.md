@@ -12,3 +12,4 @@
     * [File structure](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#file-structure)
     * [File contents](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#file-contents)
     * [Navigation and filters](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#navigation-and-filters)
+* [Frequenly Asked Questions](https://github.com/crschnick/pdx_unlimiter/wiki/Frequenly-Asked-Questions)
