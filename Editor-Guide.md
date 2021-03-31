@@ -4,10 +4,15 @@
 
 A savegame can either be compressed or uncompressed, depending on the game, whether Ironman was enabled, and user settings.
 An uncompressed one is a simple readable text file while a compressed savegame is usually in some kind of zip file format, where the contents are split into multiple files inside the zip file.
-
-![Entry](docs/data-entry.png)
-
 The Pdx-Unlimiter editor handles everything file format related for you, so you don't have to worry about the format of your savegame at all.
+
+When opening a savegame, the files contained in a compressed savegame are displayed like this:
+
+![Compressed](docs/compressed.png)
+
+If it is uncompressed, there is only one big file displayed:
+
+![Uncmpressed](docs/uncompressed.png)
 
 Note that Ironman savegames usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
 This means that you can't edit Ironman savegames directly, however you can make use of the [Ironman Converter](#a) that comes with the Pdx-Unlimiter that can turn any Ironman savegame into a normal one. (But not the other way around)
