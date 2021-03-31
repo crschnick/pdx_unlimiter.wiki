@@ -1,5 +1,3 @@
-
-
 ## Navigation
 
 The navigation bar located at the top shows you exactly
