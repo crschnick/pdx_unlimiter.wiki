@@ -14,13 +14,9 @@ If you are an experienced player of various Paradox games, you probably have enc
   
 For every item of the list above, the Pdx-Unlimiter comes with a corresponding solution.
 You can find detailed information about that in the
-[Pdx-Unlimiter Guide](https://github.com/crschnick/pdx_unlimiter/blob/master/GUIDE.md).
+[Pdx-Unlimiter Guide](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide).
 
-As a result, if you only play one campaign at a time,
-do not switch between mod configurations,
-do not make savegame backups to either savescum or protect against data loss,
-do not use any commonly used third party tools for Paradox games,
-and never edit your savegames to either experiment or do some multiplayer configuration changes,
+As a result, if nothing of the things listed above applies to you,
 then the Pdx-Unlimiter is not really useful to you!
 
 ### Is this a replacement for the Paradox Launcher?
