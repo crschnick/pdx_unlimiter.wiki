@@ -102,7 +102,13 @@ It looks like this:
 ![Nav-Bar](docs/nav-bar.png)
 
 
-## Filters
+## Navigation and Filters
+
+The navigation bar located at the top shows you exactly
+where you currently are in your savegame and also allows you go back up by clicking on any entry in the navigation bar.
+It looks like this:
+
+![Nav-Bar](docs/nav-bar.png)
 
 Since savegames contain thousands of entries, it is basically required
 to use filters in order to find entries that you are looking for.
@@ -142,3 +148,7 @@ Clears the active filter.
 <img align="left" src="docs/case.png" width=35/>
 Toggles case-sensitive matching mode for the search string.
 </p>
+
+Note that you always have to clear the filter to display all entries of an object,
+as it doesn't reset when clicking on a new list or object.
+Therefore, if you use the filter to locate a certain object, always clear the filter afterwards.
