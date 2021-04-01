@@ -2,20 +2,16 @@
 
 If you are an experienced player of various Paradox games, you probably have encountered the following situations:
 
+- Making many different checkpoint saves like *_backup_backup.eu4 that you can revert back to in case anything goes wrong and ruins your campaign
 - Playing multiple campaigns interleaved and losing the overview over where exactly you left of
-- Making many different checkpoint saves like `*_backup_backup.eu4` that you can revert
-  back to in case anything goes wrong and ruins your campaign
+- Using one or more third party tools like an Ironman converter or savegame converters to continue your savegame in another game
 - Wanting to easily edit a savegame to toy around or experiment because console commands are only limited in their power
-- Using one or more third party tools like an Ironman converter or
-  savegame converters to continue your savegame in another game 
-- Organizing and cleaning your existing savegame collection quickly
-- Waiting to load for the main menu to load because you can't use the
-  `Continue Game` button in the launcher for Ironman savegames
+- Having to wait for the main menu to load because you can't use the Continue Game button in the launcher for Ironman savegames
+- Wanting to easily organize and clean your existing savegame collection quickly
   
 For every item of the list above, the Pdx-Unlimiter comes with a corresponding solution.
 You can find detailed information about that in the
 [Pdx-Unlimiter Guide](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide).
-
 As a result, if nothing of the things listed above applies to you,
 then the Pdx-Unlimiter is not really useful to you!
 
