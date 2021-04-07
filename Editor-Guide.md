@@ -134,7 +134,7 @@ it is recommended to turn this off and only search for key names instead.
 <p>
 <img align="left" src="docs/filter.png" width=28/>
 Applies the filter string in the text field.
-Alternatively, you can press **Enter** after typing your search string.
+Alternatively, you can press <b>Enter</b> after typing your search string.
 </p>
 
 <p>
