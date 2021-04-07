@@ -101,6 +101,8 @@ It looks like this:
 
 ![Nav-Bar](docs/nav-bar.png)
 
+### Search functionality
+
 Since savegames contain thousands of entries, it is basically required
 to use filters in order to find entries that you are looking for.
 The filter bar is located at the bottom and looks like this:
@@ -122,7 +124,6 @@ Key names are located to the left of the equal sign of an entry.
 <img align="left" src="docs/value.png" width=35/>
 A toggle button to include values in the search.
 The values are the objects located to the right of the equal sign of an entry.
-
 The value is searched recursively for the search string, so even if
 the value is an object or list with many nested entries,
 it matches the filter even if only one nested entry of the value matches.
