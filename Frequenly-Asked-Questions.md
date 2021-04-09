@@ -2,6 +2,7 @@
 
 If you are an experienced player of various Paradox games, you probably have encountered the following situations:
 
+- Having to switch between many mod configurations in the Paradox Launcher and losing the overview over which savegame requires which mods
 - Making many different checkpoint saves like *_backup_backup.eu4 that you can revert back to in case anything goes wrong and ruins your campaign
 - Playing multiple campaigns interleaved and losing the overview over where exactly you left of
 - Using one or more third party tools like an Ironman converter or savegame converters to continue your savegame in another game
