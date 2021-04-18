@@ -1,3 +1,6 @@
+## Note: The editor is currently being reworked. Updates and a new guide will be coming soon!
+
+
 ## File Structure
 
 ### File formats
