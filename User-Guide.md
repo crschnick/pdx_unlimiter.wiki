@@ -9,6 +9,7 @@ Note that only relatively up-to-date installations of Paradox games with the Par
 If any installation is not detected, you can set them manually in the settings menu:
 
 ![Installations](docs/installations.png)
+  
 
 ## Savegame importing and storage
 
@@ -30,9 +31,9 @@ This separation means that changing or deleting a file from your savegame direct
 does not delete it from the Pdx-Unlimiter storage and vice-versa.
 
 You can change the internal storage directory in the settings menu and
-also open it in the file explorer by clicking on **Storage** -> **Open storage directory** in the menu bar.
+also open it in the file explorer by clicking on **Storage** -> **Open storage directory** in the menu bar.  
 
-
+&nbsp;
 ## Campaigns and folders
 
 <img align="right" src="docs/campaigns.png" height="250"/>
@@ -55,6 +56,8 @@ The campaigns and folders below are ordered by
 how recently a savegame of that campaign was launched from the Pdx-Unlimiter.
 A campaign will automatically go to the top of the list if you launch a savegame from it.
 
+
+&nbsp;
 ## Savegames
 
 You can open a campaign or folder by clicking on it.
@@ -73,6 +76,7 @@ if you want to move a savegame to another campaigns or folder,
 you can do so by dragging and dropping into it.
 
 
+&nbsp;
 ## Launching savegames
 
 If you click on a savegame entry, a status bar will pop up from the bottom.
@@ -97,6 +101,7 @@ You can still launch the savegame, but you will get a warning about which mod or
 
 ![Invalid](docs/status-bar-invalid.png)
 
+&nbsp;
 ## Savegame Actions
 
 The icon buttons located at the top right of a savegame entry
@@ -116,7 +121,7 @@ Copy functionality. This is useful to create backup copies before editing a save
 
 <p>
 <img align="left" src="docs/eu4se.png" width=35/>
-Opens the <a href="https://github.com/Osallek/Eu4SaveEditor">Eu4SavegameEditor</a>,
+Opens the <a href="https://forum.paradoxplaza.com/forum/threads/save-game-editor.1450703/">Eu4SavegameEditor</a>,
 a very user friendly editor with a map based interface.
 It is only available for Non-Ironman EU4 savegames of the latest game version.
 To have access to it, you first need to enable it in the settings menu.
@@ -150,6 +155,7 @@ Add a note to the savegame that can pop up when you launch the savegame the next
 Deletes the savegame.
 </p>
 
+&nbsp;
 ## Savegame checkpoints and savescumming
 
 In case of any unfortunate ingame event that you want to revert,
@@ -184,6 +190,7 @@ will play if the following option is enabled in the settings menu:
 - `Play sound on background import` - Play a beep sound when importing a savegame
   while a game is open and the Pdx-Unlimiter is running in the background.
 
+&nbsp;
 ## Working with the raw savegame files
 
 When you import a savegame, its original savegame file is copied into the Pdx-Unlimiter storage.
@@ -196,6 +203,7 @@ You can also export all savegame files of the entire storage into a directory
 by clicking **Storage** -> **Export storage...** in the menu bar at the top.
 This can be useful to backup your savegame collection or transfer it between different computers.
 
+&nbsp;
 ## Automatic updates
 
 The Pdx-Unlimiter comes with an autoupdate functionality.
@@ -212,6 +220,7 @@ There are several reasons why this was implemented:
   
 If you want to disable this feature, you can do so in the settings menu.
 
+&nbsp;
 ## Troubleshooting
 
 In case of any problems, you can do the following:
@@ -228,6 +237,7 @@ In case of any problems, you can do the following:
   on Windows and `~/.local/share/.pdx-unlimiter/logs` on Linux.
   (If you are an older user, your install path may be your home directory instead of the documents directory)
   
+&nbsp;
 ## Uninstallation
 
 To fully uninstall the Pdx-Unlimiter, you should do the following:
