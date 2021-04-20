@@ -165,19 +165,33 @@ While playing a supported game, a status bar that looks like will pop up:
 
 ![Running](docs/status-bar-running.png)
 
+#### Import
+
 A savegame checkpoint can be created/imported at any time while being ingame by
 clicking on **Import** button or pressing `CTRL+SHIFT+I`.
 This will import the latest savegame, shown in the center of the status bar.
+
+#### Kill
 
 By pressing either `CTRL+SHIFT+K` or **Kill** in the status bar,
 you can kill the currently running game without it having a chance to overwrite the latest savegame.
 You can simply select your latest imported savegame in the Pdx-Unlimiter and launch it again.
 
-If you just want to revert to the latest saved savegame a couple of months back,
+#### Revert to autosave
+
+If you just want to revert to the latest autosave a couple of months back,
 you can also use `CTRL+SHIFT+R` to combine the **Import** and **Kill** functions,
 i.e. import the latest savegame, kill the game process and launch it again.
 
-### Settings
+#### Load latest checkpoint
+
+Alternatively, if reverting to the latest autosave is not enough,
+you can also revert to the latest imported savegame checkpoint.
+To revert to the latest *imported* savegame of your campaign,
+you can use `CTRL+SHIFT+C` to kill the game process and automatically
+continue game from your latest checkpoint. 
+
+### Available settings
 
 In the settings menu you can also enable time-based autoimports of savegames:
 - `Enabled timed imports` - Enables automatically importing the latest
