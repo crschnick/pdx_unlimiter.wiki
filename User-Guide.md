@@ -2,12 +2,13 @@
 
 Upon installation of the Pdx-Unlimiter, you probably have a couple of Paradox games
 installed where each one has saved a lot of savegames to your computer.
-These are either saved in your **Documents** directory or your Steam cloudsave directories.
 The Pdx-Unlimiter will try to automatically detect any of those game installations and save game directories.
+Note that only the *installation* directory is required, as the savegame directories and others can be automatically located from the installation data.
 If any installation is not detected, you can set them manually in the settings menu:
 
 ![Installations](docs/installations.png)
   
+If you are using the Xbox GamePass to play your games, you can set the register the installation by clicking on the Xbox button.
 
 ## Savegame importing and storage
 
