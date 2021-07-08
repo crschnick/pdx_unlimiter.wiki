@@ -11,7 +11,7 @@ When opening a savegame, the files contained in a compressed savegame are displa
 ![Compressed](docs/compressed.png)
 
 If it is uncompressed, there is only one big file displayed.
-The data contained in both instances is still the same, just the layout of where for example the `meta` entry is located changes.
+The data contained in both instances is still the same, just the layout of where for example the contents of the `meta` entry are located changes.
 
 ![Uncmpressed](docs/uncompressed.png)
 
@@ -101,7 +101,7 @@ In this case, they are automatically merged into a synthetic list entry, to impr
 ![Synthetic-Entry](docs/synthetic.png)
 
 They are called synthetic, because these entries do not actually exist like this in the savegame.
-In the case shown above, there actually exist 732 entries with the key `rebel_faction` instead.
+In the case shown above, there actually exist 819 entries with the key `rebel_faction` instead.
 Synthetic entries can not be edited directly with an external editor, only its child nodes can.
 
 &emsp;
