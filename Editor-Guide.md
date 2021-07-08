@@ -129,7 +129,7 @@ Node jumps allow you to quickly jump to a definition:
 If this button is shown next to a node, you can click on it to jump to the node to which it refers to.
 </p>
 
-Common node jump location allow you to navigate to commonly used definitions in one click by opening the `Jump` entry in the menu bar:
+Common node jump location allow you to navigate to commonly used definitions in one click by opening the `Jump to` entry in the menu bar:
 
 ![Common-Jumps](docs/common-jumps.png)
 

@@ -11,5 +11,6 @@
     * [Uninstallation](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#uninstallation)
 * [Editor Guide](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide)
     * [File structure](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#file-structure)
-    * [Navigation and filters](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#navigation-and-filters)
+    * [Navigation](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#navigation)
+    * [Filters](https://github.com/crschnick/pdx_unlimiter/wiki/Editor-Guide#filters)
 * [Frequenly Asked Questions](https://github.com/crschnick/pdx_unlimiter/wiki/Frequenly-Asked-Questions)
