@@ -4,8 +4,6 @@ Upon installation of the Pdx-Unlimiter, you probably have a couple of Paradox ga
 installed where each one has saved a lot of savegames to your computer.
 These are either saved in your **Documents** directory or your Steam cloudsave directories.
 The Pdx-Unlimiter will try to automatically detect any of those game installations and save game directories.
-
-Note that only relatively up-to-date installations of Paradox games with the Paradox Launcher are supported.
 If any installation is not detected, you can set them manually in the settings menu:
 
 ![Installations](docs/installations.png)
@@ -135,13 +133,13 @@ You can use this text based editor, if the Eu4SaveEditor is not available or you
 
 <p>
 <img align="left" src="docs/analyze.png" width=35/>
-Uploads the savegame to https://rakaly.com to analyze it.
+Uploads the savegame to <a href="https://rakaly.com">Rakaly</a> to analyze it.
 For this to work, you first have to set your Rakaly.com <b>User ID</b> and <b>API key</b> in the settings menu.
 </p>
 
 <p>
 <img align="left" src="docs/map.png" width=35/>
-Uploads the savegame to https://skanderbeg.pm to generate maps.
+Uploads the savegame to <a href="https://skanderbeg.pm">Skanderbeg</a> to generate maps.
 For this to work, you first have to set your skanderbeg.pm <b>API key</b> in the settings menu.
 </p>
 
@@ -165,11 +163,18 @@ While playing a supported game, a status bar that looks like will pop up:
 
 ![Running](docs/status-bar-running.png)
 
+It will always show the most recent savegame of your savegames folder.
+When any file in the savegames directory changes, the status bar will update.
+
 #### Import
 
 A savegame checkpoint can be created/imported at any time while being ingame by
 clicking on **Import** button or pressing `CTRL+SHIFT+I`.
-This will import the latest savegame, shown in the center of the status bar.
+This will import the most recent savegame that was saved by the game, shown in the center of the status bar.
+
+Note that for games which only make autosaves when playing in Ironman mode and do not allow for explicit saving,
+such as CK3, you can therefore only import the latest autosave and as a result only create checkpoints every couple of months.
+Other games, such as EU4, allow you to save at any point, which allows you to create a checkpoint at any game date by saving the game first and then importing it.
 
 #### Kill
 
@@ -214,7 +219,7 @@ you can drag and drop it as you would do with a normal file.
 So you can drag a savegame from the GUI outside the Pdx-Unlimiter window and drop it anywhere as a file.
 
 You can also export all savegame files of the entire storage into a directory
-by clicking **Storage** -> **Export storage...** in the menu bar at the top.
+by clicking **Pdx-Unlimiter** -> **Sync/Backup storage...** in the menu bar at the top.
 This can be useful to backup your savegame collection or transfer it between different computers.
 
 &nbsp;
@@ -224,13 +229,12 @@ The Pdx-Unlimiter comes with an autoupdate functionality.
 Whenever you launch the Pdx-Unlimiter, it will check for a new version and download it if it exists.
 There are several reasons why this was implemented:
 
-- There are currently four supported games where each game gets regular updates.
-  In order to maintain support for each of them, new versions of the Pdx-Unlimiter have to be frequently distributed
-- To eliminate bugs of course
-- The file format of Paradox games is undocumented and messy, therefore
-  there will always be unexpected cases that have to be fixed
 - Windows SmartScreen makes manual updates unnecessary difficult since each new version is flagged as untrusted.
   You can read more about this [here](https://www.coretechnologies.com/blog/windows/microsoft-smartscreen-filter/)
+- There are currently four supported games where each game gets regular updates.
+  In order to maintain support for each of them, new versions of the Pdx-Unlimiter have to be frequently distributed
+- The file format of Paradox games is undocumented and messy, therefore
+  there will always be unexpected cases that have to be fixed
   
 If you want to disable this feature, you can do so in the settings menu.
 

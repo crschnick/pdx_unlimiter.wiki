@@ -105,6 +105,25 @@ In the case shown above, there actually exist 732 entries with the key `rebel_fa
 Synthetic entries can not be edited directly with an external editor, only its child nodes can.
 
 &emsp;
+
+### Node tags
+
+Node tags provide a graphical preview or other information for some nodes, for example CK3 coat of arms.
+If a node is tagged, the following buttons can be shown:
+<p>
+<img align="left" src="docs/preview_tag.png" width=28/>
+Indicates that a graphical preview is available.
+</p>
+<p>
+<img align="left" src="docs/info_tag.png" width=28/>
+Indicates that useful information can be shown for a node.
+</p>
+
+A CK3 coat of arms preview window looks like this:
+
+![Coat-Of-Arms](docs/coa.png)
+
+&emsp;
 &emsp;
 &emsp;
 
@@ -132,7 +151,6 @@ If this button is shown next to a node, you can click on it to jump to the node 
 Common node jump location allow you to navigate to commonly used definitions in one click by opening the `Jump to` entry in the menu bar:
 
 ![Common-Jumps](docs/common-jumps.png)
-
 
 &emsp;
 
