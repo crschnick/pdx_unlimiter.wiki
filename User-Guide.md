@@ -8,7 +8,7 @@ If any installation is not detected, you can set them manually in the settings m
 
 ![Installations](docs/installations.png)
   
-If you are using the Xbox GamePass to play your games, you can set the register the installation by clicking on the Xbox button.
+If you are using the Xbox GamePass to play your games, you can register the installation by clicking on the Xbox button.
 
 ## Savegame importing and storage
 
