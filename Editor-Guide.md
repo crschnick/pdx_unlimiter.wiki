@@ -13,7 +13,8 @@ When opening a savegame, the files contained in a compressed savegame are displa
 
 ![Compressed](docs/compressed.png)
 
-If it is uncompressed, there is only one big file displayed:
+If it is uncompressed, there is only one big file displayed.
+The data contained in both instances is still the same, just the layout of where for example the `meta` entry is located changes.
 
 ![Uncmpressed](docs/uncompressed.png)
 
@@ -28,7 +29,7 @@ If an entry has a key name, it is formatted as `<key name> = <value>` and look l
 
 ![Entry](docs/data-entry.png)
 
-If an entry does not have a key, its index is displayed as its key:
+If an entry does not have a key, its index in the parent entry is displayed as its key:
 
 ![No-Key](docs/nokey.png)
 
@@ -99,10 +100,13 @@ This merging is done for readability.
 ## Navigation and Filters
 
 The navigation bar located at the top shows you exactly
-where you currently are in your savegame and also allows you go back up by clicking on any entry in the navigation bar.
+where you currently are in your savegame and also allows you go back up by clicking on any entry in the navigation path.
 It looks like this:
 
 ![Nav-Bar](docs/nav-bar.png)
+
+You can use the arrows to go back to the last location you were at or go forward to the location you just went back from.
+On the right you can also use the edit button to edit the node you are currently looking at.
 
 ### Search functionality
 
