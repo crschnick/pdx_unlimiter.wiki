@@ -1,6 +1,3 @@
-## Note: The editor is currently being reworked. Updates and a new guide will be coming soon!
-
-
 ## File Structure
 
 ### File formats
@@ -21,6 +18,8 @@ The data contained in both instances is still the same, just the layout of where
 Note that Ironman savegames usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
 This means that you can't edit Ironman savegames directly, however you can make use of the [Ironman Converter](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter that can turn any Ironman savegame into a normal one. (But not the other way around)
 
+&emsp;
+
 ### File contents
 
 A savegame consists out of many entries, where each entry can have a name,
@@ -32,6 +31,8 @@ If an entry has a key name, it is formatted as `<key name> = <value>` and look l
 If an entry does not have a key, its index in the parent entry is displayed as its key:
 
 ![No-Key](docs/nokey.png)
+
+&emsp;
 
 #### Primitives
 
@@ -64,6 +65,8 @@ you can only assign certain things to a game specific value without breaking the
 Color
 </p>
 
+&emsp;
+
 #### Lists
 
 A value can also be a list of any of the primitive types of the ones listed above and would look like this:
@@ -77,6 +80,8 @@ For any list, you can also use a preview feature to peek at its contents:
 A button that you can hover over to get a preview of the list contents in text form.
 </p>
 
+&emsp;
+
 #### Objects
 
 If entries of a list also have key names associated with them, they can be thought of as objects.
@@ -85,6 +90,8 @@ A special type descriptor is then used to distinguish them from normal lists:
 <img align="left" src="docs/complex.png" width=28/>
 Complex type, assigned if a list contains key-value pairs on its own, its type is described as complex
 </p>
+
+&emsp;
 
 #### Synthetic lists
 
@@ -97,6 +104,10 @@ They are called synthetic, because these entries do not actually exist like this
 In the case shown above, there actually exist 732 entries with the key `rebel_faction` instead.
 This merging is done for readability.
 
+&emsp;
+&emsp;
+&emsp;
+
 ## Navigation and Filters
 
 The navigation bar located at the top shows you exactly
@@ -107,6 +118,8 @@ It looks like this:
 
 You can use the arrows to go back to the last location you were at or go forward to the location you just went back from.
 On the right you can also use the edit button to edit the node you are currently looking at.
+
+&emsp;
 
 ### Search functionality
 
