@@ -95,20 +95,20 @@ Complex type, assigned if a list contains key-value pairs on its own, its type i
 
 #### Synthetic lists
 
-It is also possible that there are multiple entries with the same key name.
-In this case, they are automatically merged into a synthetic list entry:
+It is also possible that in the underlying data, there are multiple consecutive entries with the same key name.
+In this case, they are automatically merged into a synthetic list entry, to improve readability:
 
 ![Synthetic-Entry](docs/synthetic.png)
 
 They are called synthetic, because these entries do not actually exist like this in the savegame.
 In the case shown above, there actually exist 732 entries with the key `rebel_faction` instead.
-This merging is done for readability.
+Synthetic entries can not be edited directly with an external editor, only its child nodes can.
 
 &emsp;
 &emsp;
 &emsp;
 
-## Navigation and Filters
+## Navigation
 
 The navigation bar located at the top shows you exactly
 where you currently are in your savegame and also allows you go back up by clicking on any entry in the navigation path.
@@ -121,7 +121,22 @@ On the right you can also use the edit button to edit the node you are currently
 
 &emsp;
 
-### Search functionality
+### Jumps
+
+Node jumps allow you to quickly jump to a definition:
+<p>
+<img align="left" src="docs/jump.png" width=28/>
+If this button is shown next to a node, you can click on it to jump to the node to which it refers to.
+</p>
+
+Common node jump location allow you to navigate to commonly used definitions in one click by opening the `Jump` entry in the menu bar:
+
+![Common-Jumps](docs/common-jumps.png)
+
+
+&emsp;
+
+## Filters
 
 Since savegames contain thousands of entries, it is basically required
 to use filters in order to find entries that you are looking for.
