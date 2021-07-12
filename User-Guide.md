@@ -134,8 +134,7 @@ You can use this text based editor, if the Eu4SaveEditor is not available or you
 
 <p>
 <img align="left" src="docs/analyze.png" width=35/>
-Uploads the savegame to <a href="https://rakaly.com">Rakaly</a> to analyze it.
-For this to work, you first have to set your Rakaly.com <b>User ID</b> and <b>API key</b> in the settings menu.
+Analyzes an EU4 savegame with <a href="https://rakaly.com">Rakaly.com</a>.
 </p>
 
 <p>
