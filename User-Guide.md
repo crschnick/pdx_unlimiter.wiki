@@ -28,9 +28,7 @@ import any savegame that you want to manage, i.e. it will not
 automatically import all the contents of your savegame directories.
 This separation means that changing or deleting a file from your savegame directory
 does not delete it from the Pdx-Unlimiter storage and vice-versa.
-
-You can change the internal storage directory in the settings menu and
-also open it in the file explorer by clicking on **Storage** -> **Open storage directory** in the menu bar.  
+You can change the internal storage directory in the settings menu.
 
 &nbsp;
 ## Campaigns and folders
@@ -54,6 +52,9 @@ You can also delete an entire campaign by clicking on the **Delete** button.
 The campaigns and folders below are ordered by
 how recently a savegame of that campaign was launched from the Pdx-Unlimiter.
 A campaign will automatically go to the top of the list if you launch a savegame from it.
+
+Note that some games, for example Stellaris, do not store persistent campaign information in a savegame.
+As a result, each time when you restart Stellaris and import some savegames, new campaigns are created in the Pdx-Unlimiter because there is no way to correctly determine a savegame campaign across play sessions.
 
 
 &nbsp;
