@@ -2,9 +2,9 @@
 
 ### File formats
 
-A savegame can either be compressed or uncompressed, depending on the game, whether Ironman was enabled, and user settings.
-An uncompressed one is a simple readable text file while a compressed savegame is usually in some kind of zip file format, where the contents are split into multiple files inside the zip file.
-The Pdx-Unlimiter editor handles everything file format related for you, so you don't have to worry about the format of your savegame at all.
+A savegame can either be compressed or uncompressed, depending on the game, whether Ironman was enabled, and user settings for the game.
+An uncompressed one is a simple readable text file while a compressed savegame is usually in some kind of zip file format where the contents are split into multiple files inside the zip file.
+The Pdx-Unlimiter editor handles everything file format related for you so you don't have to worry about the format of your savegame at all.
 
 When opening a savegame, the files contained in a compressed savegame are displayed like this:
 
@@ -16,23 +16,111 @@ The data contained in both instances is still the same, just the layout of where
 ![Uncmpressed](docs/uncompressed.png)
 
 Note that Ironman savegames usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
-This means that you can't edit Ironman savegames directly, however you can make use of the [Ironman Converter](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter that can turn any Ironman savegame into a normal one. (But not the other way around)
+This means that you can't edit Ironman savegames directly.
+However you can make use of the [Ironman Converter](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter that can convert any Ironman savegame into a normal one. (But not the other way around)
+You are still able to open Ironman savegames in the editor but you are not able to save the changes.
 
 &emsp;
 
 ### File contents
 
-A savegame consists out of many entries, where each entry can have a name,
+A savegame consists out of many node entries, where each entry can have a name,
 also called the key, and an associated value.
 If an entry has a key name, it is formatted as `<key name> = <value>` and look like this:
 
 ![Entry](docs/data-entry.png)
 
-If an entry does not have a key, its index in the parent entry is displayed as its key:
+If an entry does not have a key name, its index in the parent entry is displayed as its key:
 
 ![No-Key](docs/nokey.png)
 
 &emsp;
+
+## Navigation
+
+The navigation bar located at the top shows you exactly
+where you are currently located in your savegame and also allows you go back up by clicking on any entry in the navigation path.
+It looks like this:
+
+![Nav-Bar](docs/nav-bar.png)
+
+You can use the arrows to go back to the last location you were at or go forward to the location you just went back from.
+On the right you can also use the edit button to edit the node you are currently looking at with an external text editor.
+
+&emsp;
+
+### Jumps
+
+Node jumps allow you to quickly jump to the actual definition of a data structure:
+<p>
+<img align="left" src="docs/jump.png" width=28/>
+If this button is shown next to a node, you can click on it to jump to the node to which it refers to.
+</p>
+This is useful in cases where the actual data is defined somewhere else and the current entry only refers to this data definition.
+
+Common node jump locations allow you to instantly navigate to commonly used definitions in one click by opening the `Jump to` entry in the menu bar:
+![Common-Jumps](docs/common-jumps.png)
+These common jump locations try to cover the most used locations so that you don't have to manually search for them.
+
+&emsp;
+
+## Filters
+
+Since savegames contain thousands of node entries, it is basically required
+to use filters in order to find entries that you are looking for.
+The filter bar is located at the bottom and looks like this:
+
+![Filter](docs/filter-bar.png)
+
+The search string can be entered into the text field.
+To apply a search string, you have to press **Enter**.
+On the right, the **Showing results for ...** label shows the currently active filter
+The various buttons on the bar have the following usages:
+
+<p>
+<img align="left" src="docs/key.png" width=35/>
+A toggle button to include key names in the search.
+Key names are located to the left of the equal sign of an entry.
+</p>
+
+<p>
+<img align="left" src="docs/value.png" width=35/>
+A toggle button to include node values in the search.
+The values are the objects located to the right of the equal sign of an entry.
+The value is searched recursively for the search string, so even if
+the value is an object or list with many nested entries,
+it matches the filter even if only one nested entry of the value matches.
+Therefore, if applying your search string does not have any visible effect in narrowing your choices down,
+it is recommended to turn this off and only search for key names instead.
+</p>
+
+<p>
+<img align="left" src="docs/filter.png" width=28/>
+Applies the filter string in the text field.
+Alternatively, you can press <b>Enter</b> after typing your search string.
+</p>
+
+<p>
+<img align="left" src="docs/clear.png" width=28/>
+Clears the active filter.
+</p>
+
+<p>
+<img align="left" src="docs/case.png" width=35/>
+Toggles case-sensitive matching mode for the search string.
+</p>
+
+Note that you always have to clear the filter to display all entries of an object,
+as it doesn't reset when clicking on a new list or object.
+Therefore, if you used the filter to locate a certain definition, always clear the filter afterwards.
+
+&emsp;
+
+## Data Types
+
+To the right of the `=` sign, you can find the value of each node entry:
+![Values](docs/data-entry.png)
+The value can be one of many different types:
 
 #### Primitives
 
@@ -126,80 +214,3 @@ A CK3 coat of arms preview window looks like this:
 &emsp;
 &emsp;
 &emsp;
-
-## Navigation
-
-The navigation bar located at the top shows you exactly
-where you currently are in your savegame and also allows you go back up by clicking on any entry in the navigation path.
-It looks like this:
-
-![Nav-Bar](docs/nav-bar.png)
-
-You can use the arrows to go back to the last location you were at or go forward to the location you just went back from.
-On the right you can also use the edit button to edit the node you are currently looking at.
-
-&emsp;
-
-### Jumps
-
-Node jumps allow you to quickly jump to a definition:
-<p>
-<img align="left" src="docs/jump.png" width=28/>
-If this button is shown next to a node, you can click on it to jump to the node to which it refers to.
-</p>
-
-Common node jump location allow you to navigate to commonly used definitions in one click by opening the `Jump to` entry in the menu bar:
-
-![Common-Jumps](docs/common-jumps.png)
-
-&emsp;
-
-## Filters
-
-Since savegames contain thousands of entries, it is basically required
-to use filters in order to find entries that you are looking for.
-The filter bar is located at the bottom and looks like this:
-
-![Filter](docs/filter-bar.png)
-
-The search string can be entered into the text field.
-To apply a search string, you have to press **Enter**.
-On the right, the **Showing results for ...** label shows the currently active filter
-The various buttons on the bar have the following usages:
-
-<p>
-<img align="left" src="docs/key.png" width=35/>
-A toggle button to include keys in the search.
-Key names are located to the left of the equal sign of an entry.
-</p>
-
-<p>
-<img align="left" src="docs/value.png" width=35/>
-A toggle button to include values in the search.
-The values are the objects located to the right of the equal sign of an entry.
-The value is searched recursively for the search string, so even if
-the value is an object or list with many nested entries,
-it matches the filter even if only one nested entry of the value matches.
-Therefore, if applying your search string does not have any visible effect in narrowing your choices down,
-it is recommended to turn this off and only search for key names instead.
-</p>
-
-<p>
-<img align="left" src="docs/filter.png" width=28/>
-Applies the filter string in the text field.
-Alternatively, you can press <b>Enter</b> after typing your search string.
-</p>
-
-<p>
-<img align="left" src="docs/clear.png" width=28/>
-Clears the active filter.
-</p>
-
-<p>
-<img align="left" src="docs/case.png" width=35/>
-Toggles case-sensitive matching mode for the search string.
-</p>
-
-Note that you always have to clear the filter to display all entries of an object,
-as it doesn't reset when clicking on a new list or object.
-Therefore, if you use the filter to locate a certain object, always clear the filter afterwards.
