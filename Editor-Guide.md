@@ -59,7 +59,9 @@ If this button is shown next to a node, you can click on it to jump to the node 
 This is useful in cases where the actual data is defined somewhere else and the current entry only refers to this data definition.
 
 Common node jump locations allow you to instantly navigate to commonly used definitions in one click by opening the `Jump to` entry in the menu bar:
+
 ![Common-Jumps](docs/common-jumps.png)
+
 These common jump locations try to cover the most used locations so that you don't have to manually search for them.
 
 &emsp;
@@ -119,7 +121,9 @@ Therefore, if you used the filter to locate a certain definition, always clear t
 ## Data Types
 
 To the right of the `=` sign, you can find the value of each node entry:
+
 ![Values](docs/data-entry.png)
+
 The value can be one of many different types:
 
 #### Primitives
