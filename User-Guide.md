@@ -136,7 +136,7 @@ You can use this text based editor, if the Eu4SaveEditor is not available or you
 
 <p>
 <img align="left" src="docs/analyze.png" width=35/>
-Analyzes an EU4 savegame with <a href="https://rakaly.com">Rakaly.com</a>.
+Analyzes an EU4 savegame with <a href="https://pdx.tools">PDX Tools</a>.
 </p>
 
 <p>
