@@ -110,8 +110,9 @@ These buttons perform the following actions:
 
 <p>
 <img align="left" src="docs/melt.png" width=35/>
-Ironman converter, only available for Ironman savegames. This allows you to
-convert ironman savegames into non-ironman savegames, also called 'melting'.
+Ironman converter / Melter, only available for encrypted binary savegames. This allows you to
+convert binary savegames into text-based savegames, also called 'melting'.
+In most cases, this functionality is used to convert Ironman savegames into normal savegames.
 </p>
 
 <p>
