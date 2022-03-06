@@ -227,7 +227,7 @@ This can be useful to backup your savegame collection or transfer it between dif
 &nbsp;
 ## Automatic updates
 
-The Pdx-Unlimiter comes with an autoupdate functionality.
+The installer-based version of the Pdx-Unlimiter comes with an autoupdate functionality.
 Whenever you launch the Pdx-Unlimiter, it will check for a new version and download it if it exists.
 There are several reasons why this was implemented:
 
@@ -239,6 +239,8 @@ There are several reasons why this was implemented:
   there will always be unexpected cases that have to be fixed
   
 If you want to disable this feature, you can do so in the settings menu.
+
+In case you are using the standalone version, you have to manually download updates from the releases page.
 
 &nbsp;
 ## Troubleshooting
