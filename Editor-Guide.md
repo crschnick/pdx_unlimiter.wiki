@@ -15,10 +15,11 @@ The data contained in both instances is still the same, just the layout of where
 
 ![Uncmpressed](docs/uncompressed.png)
 
-Note that Ironman savegames usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
-This means that you can't edit Ironman savegames directly.
-However you can make use of the [Ironman Converter](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter that can convert any Ironman savegame into a normal one. (But not the other way around)
-You are still able to open Ironman savegames in the editor but you are not able to save the changes.
+Note that some savegames (mostly Ironman and Multiplayer ones) usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
+This means that you can't edit most Ironman savegames and some others directly.
+The lock icon and the fact that the save button is disabled indicates that a savegame is not directly editable.
+However, you can make use of the [Melter functionality](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter to convert any encrypted binary savegames into normal text-based ones. (But not the other way around)
+You are then able to open the melted savegame in the editor and can save the changes.
 
 &emsp;
 
