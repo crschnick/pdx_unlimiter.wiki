@@ -1,3 +1,4 @@
+* [Downloads](https://github.com/crschnick/pdx_unlimiter/wiki)
 * [User Guide](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide)
     * [Game Installations](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#game-installations)
     * [Importing savegames](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-importing-and-storage)
