@@ -28,10 +28,8 @@ mods or connecting your Paradox account.
 - CK3: Full support
 - HOI4: Yes, but currently lacking a savegame information display like for EU4 and CK3
 - Stellaris: Yes, but currently lacking a savegame information display like for EU4 and CK3
-
-Note that only installations using the Paradox Launcher are supported.
-I.e. very old game versions do not work.
-
+- CK2: Yes, but currently lacking a savegame information display like for EU4 and CK3
+- Victoria 2: Yes, but currently lacking a savegame information display like for EU4 and CK3
 
 ### Can I use this in combination with other launchers?
 
@@ -41,4 +39,4 @@ you can still use the Pdx-Unlimiter as it does not interfere with managing mods.
 
 ### What operating systems are supported?
 
-Windows and Linux.
+Windows, Linux, and Mac.
