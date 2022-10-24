@@ -22,4 +22,5 @@ Renders coat of arms images for a given game and saves them into a directory:
 The coat of arms renderer is also integrated into the Pdx-Unlimiter editor.
 You can open the coat of arms preview window by opening any game data file or save game that contains a coat of arms definition:
 
-![image](https://user-images.githubusercontent.com/72509152/197568286-0541fa66-98d7-45e4-b0a7-d2c9c8bde2b8.png)
+![image](https://user-images.githubusercontent.com/72509152/197568619-2417bc31-ec85-41ce-be6c-09c4f8ef50cc.png)
+
