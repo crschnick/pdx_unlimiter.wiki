@@ -24,6 +24,7 @@ mods or connecting your Paradox account.
 
 ### What games are supported?
 
+- Victoria 3: Full support
 - EU4: Full support
 - CK3: Full support
 - HOI4: Yes, but currently lacking a savegame information display like for EU4 and CK3
