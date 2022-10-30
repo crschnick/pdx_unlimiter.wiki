@@ -4,19 +4,24 @@ The Pdx-Unlimiter exposes its coat of arms renderer in multiple ways:
 
 ### CLI
 
-Renders coat of arms images for a given game and saves them into a directory:
+	Renders coat of arms images for a given game and saves them into a directory.
+	Usage: Pdx-Unlimiter render -g=<game> [-h=<height>] -o=<output> [-l=<selector>]... [-m=<mod>]...
 
-	Usage: Pdx-Unlimiter render -g=<game> [-h=<height>] [-l=<selector>]
-								[-o=<output>]
-	  -g, --game=<game>         The game id (ck3 or vic3)
-	  -o, --output=<output>     The output directory
+	  -g, --game=<game>       The game id (ck3 or vic3)
+	  -m, --mod=<mod>         Additional mods to include when looking for coat of
+								arms definitions. Note that the mod name has to be
+								specified here, not its location.
+								Default: []
+	  -o, --output=<output>   The output directory
 	  -l, --selector=<selector> An optional selector. If set, only the selected coat
-				      of arms by name is rendered and outputted.
-                                      Note that you can also specify multiple of them.
-	  -h, --height=<height>     The output image height. The image width is
-				      calculated by multiplying the aspect ratio with
-				      this value.
-				      Default: 256
+								of arms by name is rendered and outputted. Note
+								that you can also specify multiple selectors.
+	  -h, --height=<height>   The output image height. The image width is
+								calculated by multiplying the aspect ratio with
+								this value.
+								Default: 256
+
+
 
 ### Editor Integration
 
