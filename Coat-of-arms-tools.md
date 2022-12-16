@@ -32,5 +32,8 @@ You can open the coat of arms preview window by opening any game data file or sa
 For this, go to `Pdx-Unlimiter` -> `Open Pdx-U Editor` in the menu bar and select a file that contains your coat of arms definitions.
 For Victoria 3 this can either be a coat of arms definition file from the game files or one from a mod.
 
+Note that this method however has some limitations as the editor is usually not scanning mod assets.
+Therefore, if you want to render coat of arms of custom mods, you should use the CLI.
+
 ![image](https://user-images.githubusercontent.com/72509152/197568619-2417bc31-ec85-41ce-be6c-09c4f8ef50cc.png)
 
