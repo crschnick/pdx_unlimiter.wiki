@@ -2,26 +2,20 @@
 
 Upon installation of the Pdx-Unlimiter, you probably have a couple of Paradox games
 installed where each one has saved a lot of savegames to your computer.
-The Pdx-Unlimiter will try to automatically detect any of those game installations and save game directories.
-Note that only the *installation* directory is required, as the savegame directories and others can be automatically located from the installation data.
-If any installation is not detected, you can set them manually in the settings menu:
+The Pdx-Unlimiter will try to automatically detect any of those game installations and savegame directories.
+Note that only the *installation* directory is required, the savegame directories and others can be automatically located from the installation data. If any installation is not detected, you can set them manually in the settings menu:
 
 ![Installations](docs/installations.png)
   
-If you are using the Xbox GamePass to play your games, you can register the installation by clicking on the Xbox button.
+If you are using the Xbox GamePass to play your games, you can register the installation by clicking on the Xbox button as you can't browse for it manually.
 
 ## Savegame importing and storage
 
-The Pdx-Unlimiter has an internal savegame storage that is
-independent of the savegame directories of your installed games.
-To manage a savegame with the Pdx-Unlimiter, you therefore first have to import it.
-There are several different ways of doing that:
+The Pdx-Unlimiter has an internal savegame storage that is independent of the savegame directories of your installed games. To manage a savegame with the Pdx-Unlimiter, you therefore first have to import it. There are several different ways of doing that:
 
 - By clicking the **Import** button in the menu bar, which will open a separate import window.
-- Dragging and dropping the savegame files into the Pdx-Unlimiter window.
-  This also works for folders that contain savegames.
-- Double clicking any savegame file if its extension is associated with the Pdx-Unlimiter.
-  This includes `.eu4` `.hoi4`, `.ck3` and `.sav` files.
+- Dragging and dropping the savegame files into the Pdx-Unlimiter window. This also works for folders that contain savegames.
+- Double clicking any savegame file if its extension is associated with the Pdx-Unlimiter. This includes `.eu4` `.hoi4`, `.ck3` and `.sav` files.
 
 For performance reasons and to prevent the storage from bloating, you have to explicitly
 import any savegame that you want to manage, i.e. it will not
@@ -31,50 +25,32 @@ does not delete it from the Pdx-Unlimiter storage and vice-versa.
 You can change the internal storage directory in the settings menu.
 
 &nbsp;
-## Campaigns and folders
+## Campaigns
 
 <img align="right" src="docs/campaigns.png" height="250"/>
 
-When you import savegames, they are automatically grouped by identifying
-other savegames that belong to the same campaign playthrough.
-These campaigns are shown on the left and look like this:
+When you import savegames, they are automatically grouped with other savegames that belong to the same campaign playthrough. These campaigns are shown on the left and look like this:
 
-In addition to campaigns, you can also create folders by clicking on the **Add Folder** button
-shown in the picture.
-A folder is meant to store various savegames that might belong to entirely different campaigns.
-An example is the generated **Melted Savegames** folder that stores any converted Ironman savegame.
-To move savegames into a folder, just drag and drop them there.
+In addition to campaigns, you can create custom campaign branches. Any savegame that originates from this new branch will be automatically assigned to the correct campaign branch when imported. This allows you to freely experiment on multiple different campaign paths from one origin savegame.
 
-At the top there is also a search bar that you can use to quickly find specific campaigns or savegames.
+At the top there is also a search bar that you can use to quickly filter specific campaigns or savegames by name.
 The campaign name can be edited by clicking on it.
 You can also delete an entire campaign by clicking on the **Delete** button.
 
-The campaigns and folders below are ordered by
-how recently a savegame of that campaign was launched from the Pdx-Unlimiter.
+The campaigns below are ordered by how recently a savegame of that campaign was launched from the Pdx-Unlimiter.
 A campaign will automatically go to the top of the list if you launch a savegame from it.
-
-Note that some games, for example Stellaris, do not store persistent campaign information in a savegame.
-As a result, each time when you restart Stellaris and import some savegames, new campaigns are created in the Pdx-Unlimiter because there is no way to correctly determine a savegame campaign across play sessions.
-
 
 &nbsp;
 ## Savegames
 
-You can open a campaign or folder by clicking on it.
-Then you can see the contained savegames, ordered by their in-game dates.
+You can open a campaign by clicking on it. In it you can see a list of all the contained savegames, ordered by their in-game dates.
 A savegame entry looks like this:
 
 <img src="docs/savegame.png" align="right" height="200"/>
 
 All savegame entries contain some information about their current state of the game
 to make it easier for you to identify the right one to use.
-They also have a name, visible at the top center.
-This name can be changed, by clicking on it.
-
-A savegame entry behaves like a normal file in the sense that
-if you want to move a savegame to another campaigns or folder,
-you can do so by dragging and dropping into it.
-
+They also have an optional name at the top center, which can be changed by clicking on it.
 
 &nbsp;
 ## Launching savegames
@@ -90,16 +66,18 @@ This will however not launch the game automatically.
 
 You can also launch the selected savegame directly by clicking the **Continue Game** button.
 This direct launch will automatically attempt to enable every required mod and dlc.
-This will bypass the Paradox launcher and main menu, i.e. saving a lot of time.
+This will bypass the Paradox launcher and main menu, saving you a lot of time.
 
 **Start Launcher** will start your active launcher, usually the Paradox Launcher,
 in which you can then click **Continue Game** to launch the selected savegame.
-This is useful, if you want to change your mod or dlc configurations.
+This is useful, if you want to change your mod or dlc configurations prior to launching the game.
 
-If some content is missing, or the game version is not compatible, a red status bar will be shown.
+If some content is missing or the game version is not compatible, a red status bar will be shown.
 You can still launch the savegame, but you will get a warning about which mod or dlc is missing.
 
 ![Invalid](docs/status-bar-invalid.png)
+
+If you choose to still launch the game, bad things might happen.
 
 &nbsp;
 ## Savegame Actions
@@ -121,28 +99,8 @@ Copy functionality. This is useful to create backup copies before editing a save
 </p>
 
 <p>
-<img align="left" src="docs/eu4se.png" width=35/>
-Opens the <a href="https://forum.paradoxplaza.com/forum/threads/save-game-editor.1450703/">Eu4SavegameEditor</a>,
-a very user friendly editor with a map based interface.
-It is only available for Non-Ironman EU4 savegames of the latest game version.
-To have access to it, you first need to enable it in the settings menu.
-</p>
-
-<p>
 <img align="left" src="docs/edit.png" width=35/>
-Opens the Pdx-Unlimiter savegame editor, only available for Non-Ironman savegames.
-You can use this text based editor, if the Eu4SaveEditor is not available or you need advanced editing features.
-</p>
-
-<p>
-<img align="left" src="docs/analyze.png" width=35/>
-Analyzes an EU4 savegame with <a href="https://pdx.tools">PDX Tools</a>.
-</p>
-
-<p>
-<img align="left" src="docs/map.png" width=35/>
-Uploads the savegame to <a href="https://skanderbeg.pm">Skanderbeg</a> to generate maps.
-For this to work, you first have to set your skanderbeg.pm <b>API key</b> in the settings menu.
+Opens the Pdx-Unlimiter savegame editor.
 </p>
 
 <p>
@@ -215,13 +173,13 @@ will play if the following option is enabled in the settings menu:
 ## Working with the raw savegame files
 
 When you import a savegame, its original savegame file is copied into the Pdx-Unlimiter storage.
-If you want to access that savegame file after importing it, you can easily do so, since
-a savegame entry in the Pdx-Unlimiter behaves like a normal file in the sense that
+If you want to access that savegame file after importing it, you can easily do so.
+A savegame entry in the Pdx-Unlimiter behaves like a normal file in the sense that
 you can drag and drop it as you would do with a normal file.
 So you can drag a savegame from the GUI outside the Pdx-Unlimiter window and drop it anywhere as a file.
 
 You can also export all savegame files of the entire storage into a directory
-by clicking **Pdx-Unlimiter** -> **Sync/Backup storage...** in the menu bar at the top.
+by clicking **Pdx-Unlimiter** -> **Backup storage...** in the menu bar at the top.
 This can be useful to backup your savegame collection or transfer it between different computers.
 
 &nbsp;
@@ -233,7 +191,7 @@ There are several reasons why this was implemented:
 
 - Windows SmartScreen makes manual updates unnecessary difficult since each new version is flagged as untrusted.
   You can read more about this [here](https://www.coretechnologies.com/blog/windows/microsoft-smartscreen-filter/)
-- There are currently four supported games where each game gets regular updates.
+- There are many supported games where each game gets regular updates.
   In order to maintain support for each of them, new versions of the Pdx-Unlimiter have to be frequently distributed
 - The file format of Paradox games is undocumented and messy, therefore
   there will always be unexpected cases that have to be fixed
@@ -263,9 +221,8 @@ In case of any problems, you can do the following:
 ## Uninstallation
 
 To fully uninstall the Pdx-Unlimiter, you should do the following:
-- If you want to save all the savegames managed by the Pdx-Unlimiter somewhere,
-  use **Storage** -> **Export storage...** in the menu bar
+- Backup all the savegames managed by the Pdx-Unlimiter somewhere
 - Uninstall the program in the control panel as you would do with any other application
+- If you are using Windows, delete the directory `%LOCALAPPDATA%\Programs\Pdx-Unlimiter`
 - Delete the data directory that contains savegames and settings data at
   `<documents directory>\Pdx-Unlimiter` on Windows or `~/.local/share/.pdx-unlimiter` on Linux
-- If you are using Windows, delete the directory `%LOCALAPPDATA%\Programs\Pdx-Unlimiter`
