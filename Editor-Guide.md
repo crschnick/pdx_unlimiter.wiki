@@ -1,3 +1,28 @@
+## Preface
+
+### Encryption
+
+Some savegames (mostly Ironman and Multiplayer ones) usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
+This means that you can't edit most Ironman savegames and some others directly.
+The lock icon and the fact that the save button is disabled indicates that a savegame is not directly editable.
+However, you can make use of the [Melter functionality](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter to convert any encrypted binary savegames into normal text-based ones. (But not the other way around)
+You are then able to open the melted savegame in the editor and can save the changes.
+
+Alternatively, you can also use game functionality such as a debug mode or settings file configuration to save all files unencrypted.
+How this works is heavily game dependent however.
+For games like Victoria 3 this is currently the only option make encrypted saves editable as the Pdx-Unlimiter does not have an accurate melter yet for Victoria 3.
+Cloud saves are especially tricky to convert to plaintext using a game specific method.
+So prefer creating local campaigns rather than cloud campaigns if you intend to ever edit them.
+
+### Achievement Eligibility
+
+Whenever you perform an edit, the savegame checksum becomes invalid and the game disables achievements.
+For games where achievement eligibility conditions are relaxed, such as CK3 and VIC3, you can easily restore the achievement eligibility again.
+To achieve this, load the edited savegame in-game, save it in-game, restart the game and load that save again.
+This should restore the achievement eligibility.
+
+&emsp;
+
 ## File Structure
 
 ### File formats
@@ -14,20 +39,6 @@ If it is uncompressed, there is only one big file displayed.
 The data contained in both instances is still the same, just the layout of where for example the contents of the `meta` entry are located changes.
 
 ![Uncmpressed](docs/uncompressed.png)
-
-### Encryption
-
-Note that some savegames (mostly Ironman and Multiplayer ones) usually have a special encryption for its file contents, so that users can't easily tamper with the savegames.
-This means that you can't edit most Ironman savegames and some others directly.
-The lock icon and the fact that the save button is disabled indicates that a savegame is not directly editable.
-However, you can make use of the [Melter functionality](https://github.com/crschnick/pdx_unlimiter/wiki/User-Guide#savegame-actions) that comes with the Pdx-Unlimiter to convert any encrypted binary savegames into normal text-based ones. (But not the other way around)
-You are then able to open the melted savegame in the editor and can save the changes.
-
-Alternatively, you can also use game functionality such as a debug mode or settings file configuration to save all files unencrypted.
-How this works is heavily game dependent however.
-For games like Victoria 3 this is currently the only option make encrypted saves editable as the Pdx-Unlimiter does not have an accurate melter yet for Victoria 3.
-Cloud saves are especially tricky to convert to plaintext using a game specific method.
-So prefer creating local campaigns rather than cloud campaigns if you intend to ever edit them.
 
 &emsp;
 
