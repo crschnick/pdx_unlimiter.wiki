@@ -4,7 +4,7 @@ The Pdx-Unlimiter exposes its coat of arms renderer in multiple ways:
 
 ### CLI
 
-Note that you can make use of the command-line interface only in the standalone version.
+Note that you can make use of the command-line interface only in the standalone zip version of the Pdx-Unlimiter, not in the installers.
 
 	Renders coat of arms images for a given game and saves them into a directory.
 	Usage: Pdx-Unlimiter render -g=<game> [-h=<height>] -o=<output> [-l=<selector>]... [-m=<mod>]...
