@@ -17,9 +17,6 @@ So prefer creating local campaigns rather than cloud campaigns if you intend to 
 ### Achievement Eligibility
 
 Whenever you perform an edit, the savegame checksum becomes invalid and the game disables achievements.
-For games where achievement eligibility conditions are relaxed, such as CK3 and VIC3, you can easily restore the achievement eligibility again.
-To achieve this, load the edited savegame in-game, save it in-game, restart the game and load that save again.
-This should restore the achievement eligibility.
 
 &emsp;
 
