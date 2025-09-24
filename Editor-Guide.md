@@ -235,3 +235,23 @@ A CK3 coat of arms preview window looks like this:
 &emsp;
 &emsp;
 &emsp;
+
+## Complex edits
+
+If you want to do more than just changing a simple value, you will have to use the external text editor integration of the editor. You can edit the contents via the edit button in the top-right corner:
+
+![Nav-Bar](docs/nav-bar.png)
+
+This will open the entire node in a text editor. You can configure the editor it uses in the editor settings menu. Once you save your changes made in the text editor, the Pdx-Unlimiter will register the change and apply your changes to the data structure.
+
+### Modifying nodes
+
+Any changes will be parsed and applied to the node. This can even include data type changes, so make sure you know what you're doing. The editor will validate that the syntax is correct, but not whether the actual contents make sense for the game. 
+
+### Deleting nodes
+
+If you want to delete a whole node, just deleting all the contents in the text editor isn't going to work. Instead, to delete the node, you have to navigate to the parent node in the navigation bar, and click edit on this node. Then remove the single node from the parent and save.
+
+### Synthetic nodes
+
+Nodes of the synthetic data type cannot be edited directly as they don't exist as shown in the save itself. Instead, you can use the same approach as deleting nodes where you navigate to the parent node in the navigation bar first and edit that one instead. 
