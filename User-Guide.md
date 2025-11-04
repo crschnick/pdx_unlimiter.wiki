@@ -13,9 +13,9 @@ If you are using the Xbox GamePass to play your games, you can register the inst
 
 The Pdx-Unlimiter has an internal savegame storage that is independent of the savegame directories of your installed games. To manage a savegame with the Pdx-Unlimiter, you therefore first have to import it. There are several different ways of doing that:
 
-- By clicking the **Import** button in the menu bar, which will open a separate import window.
+- By clicking the **Import** button, which will open a separate import window.
 - Dragging and dropping the savegame files into the Pdx-Unlimiter window. This also works for folders that contain savegames.
-- Double clicking any savegame file if its extension is associated with the Pdx-Unlimiter. This includes `.eu4` `.hoi4`, `.ck3` and `.sav` files.
+- Double clicking any savegame file if its extension is associated with the Pdx-Unlimiter. This includes `.eu4` `.hoi4`, `.ck3`, `.vic3`, `.eu5`, and `.sav` files.
 
 For performance reasons and to prevent the storage from bloating, you have to explicitly
 import any savegame that you want to manage, i.e. it will not
@@ -206,7 +206,7 @@ In case you are using the standalone version, you have to manually download upda
 In case of any problems, you can do the following:
 
 - Use the automatic report functionality of the error reporter if it comes up
-- You can also open the issue reporter at **Help** -> **Report issue** in the menu bar
+- You can also open the issue reporter at **Troubleshooting** -> **Report issue** in the menu bar
 - Alternatively, you can also open an issue on GitHub and describe the error
   in more detail or visit the Pdx-Unlimiter Discord server
 - If you want to try to reset all your settings, delete the directory
