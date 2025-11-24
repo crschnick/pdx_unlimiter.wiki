@@ -248,10 +248,6 @@ This will open the entire node in a text editor. You can configure the editor it
 
 Any changes will be parsed and applied to the node. This can even include data type changes, so make sure you know what you're doing. The editor will validate that the syntax is correct, but not whether the actual contents make sense for the game. 
 
-### Deleting nodes
-
-If you want to delete a whole node, just deleting all the contents in the text editor isn't going to work. Instead, to delete the node, you have to navigate to the parent node in the navigation bar, and click edit on this node. Then remove the single node from the parent and save.
-
 ### Synthetic nodes
 
 Nodes of the synthetic data type cannot be edited directly as they don't exist as shown in the save itself. Instead, you can use the same approach as deleting nodes where you navigate to the parent node in the navigation bar first and edit that one instead. 
